@@ -18,7 +18,7 @@ async function getToken() {
     '--auth-flow', 'USER_PASSWORD_AUTH',
     '--auth-parameters', JSON.stringify({ USERNAME, PASSWORD }),
     '--region', REGION,
-    '--profile', 'rutabrasil',
+    '--profile', 'loshuapes',
   ], { encoding: 'utf8' });
   return JSON.parse(result).AuthenticationResult.IdToken;
 }

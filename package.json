@@ -1,15 +1,15 @@
 {
-  "name": "rutabrasil-backend",
+  "name": "loshuapes-backend",
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "sandbox": "npx ampx sandbox --profile rutabrasil",
-    "sandbox:once": "npx ampx sandbox --profile rutabrasil --once",
-    "generate": "npx ampx generate graphql-client-code --format modelgen --model-target javascript --out src/graphql --profile rutabrasil",
-    "deploy": "npx ampx pipeline-deploy --branch main --profile rutabrasil",
-    "cdk:synth": "cd cdk && npx cdk synth --profile rutabrasil",
-    "cdk:deploy": "cd cdk && npx cdk deploy --profile rutabrasil --require-approval never",
-    "cdk:diff": "cd cdk && npx cdk diff --profile rutabrasil",
+    "sandbox": "npx ampx sandbox --profile loshuapes",
+    "sandbox:once": "npx ampx sandbox --profile loshuapes --once",
+    "generate": "npx ampx generate graphql-client-code --format modelgen --model-target javascript --out src/graphql --profile loshuapes",
+    "deploy": "npx ampx pipeline-deploy --branch main --profile loshuapes",
+    "cdk:synth": "cd cdk && npx cdk synth --profile loshuapes",
+    "cdk:deploy": "cd cdk && npx cdk deploy --profile loshuapes --require-approval never",
+    "cdk:diff": "cd cdk && npx cdk diff --profile loshuapes",
     "seed:roles": "node scripts/seed-roles.mjs",
     "seed:orgs": "node scripts/seed-organizations.mjs"
   },
